@@ -1,0 +1,23 @@
+server:
+  port: 8090
+  servlet:
+    context-path: /service-dispatcher
+
+spring:
+  application:
+    name: service-dispatcher
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+logging:
+  level:
+    root: INFO
+    com.nsdev.service_dispatcher: INFO
