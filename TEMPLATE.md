@@ -72,7 +72,7 @@ Minimum dependencies:
 For Java:
 
 ```xml
-<maven.compiler.release>17</maven.compiler.release>
+<maven.compiler.release>26</maven.compiler.release>
 ```
 
 Lombok is fine for DTOs/properties, but keep it `provided` and annotation-processor only. Do not package Lombok as a runtime dependency.
@@ -483,7 +483,7 @@ class ExamplePluginAutoConfigurationTest {
 Before shipping a plugin:
 
 - Build with `mvn clean package`.
-- Confirm Java release is 17.
+- Confirm Java release is 26.
 - Confirm the JAR is not executable/repackaged.
 - Copy the JAR, and any required dependency JARs, to `<deployment-directory>/plugins/`.
 - Restart the dispatcher.
